@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chahat Boutique | Luxury Ethnic & Indo-Ethnic Wear Raipur</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: {
+                            50: '#FDFBF7',
+                            100: '#F8F3EB',
+                            200: '#F2E9DB',
+                            300: '#E6D7C3'
+                        },
+                        burgundy: {
+                            50: '#FDF2F3',
+                            100: '#FAD4D6',
+                            600: '#9B111E',
+                            800: '#6B0810',
+                            900: '#4A040A'
+                        },
+                        gold: {
+                            400: '#D4AF37',
+                            500: '#C5A059',
+                            600: '#AA8237'
+                        },
+                        charcoal: '#1C1A19'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #FDFBF7;
+            color: #1C1A19;
+            overflow-x: hidden;
+        }
+
+        .font-editorial {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Glassmorphism Navbar */
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Untinted Hero with Burgundy Glass Card */
+        .hero-bg-natural {
+            background-image: url('signboard.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .burgundy-glass-card {
+            background: rgba(107, 8, 16, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(197, 160, 89, 0.35);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+        }
+
+        /* Circular Logo Frame */
+        .logo-circle-frame {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 2px solid #C5A059;
+            background-color: #6B0810;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(107, 8, 16, 0.2);
+            shrink: 0;
+        }
+
+        /* Image Zoom & Vignette Effects */
+        .img-zoom-container {
+            overflow: hidden;
+        }
+        .img-zoom {
+            transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .img-zoom-container:hover .img-zoom {
+            transform: scale(1.06);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8F3EB;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #6B0810;
+            border-radius: 4px;
+        }
+
+        .badge-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .7; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-burgundy-800 selection:text-ivory-50">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-burgundy-900 text-ivory-100 text-xs py-2 px-4 tracking-widest uppercase text-center font-medium border-b border-gold-500/30">
+        <span class="inline-flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-gold-400 badge-pulse"></span>
+            Raipur's Favorite Destination for Ethnic, Indo-Ethnic & Daily Wear | Visit Us in Tatibandh Colony
+        </span>
+    </div>
+
+    <!-- STICKY NAVIGATION -->
+    <nav class="sticky top-0 z-50 glass-nav border-b border-burgundy-800/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Brand Logo & Name with CIRCULAR LOGO -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="logo-circle-frame group-hover:scale-105 transition-transform duration-300">
+                        <img src="logo.png" alt="Chahat Boutique Logo" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='unnamed.png';">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-editorial text-2xl font-bold tracking-wider text-burgundy-800 leading-tight">CHAHAT</span>
+                        <span class="text-[9px] uppercase tracking-[0.25em] text-gold-600 font-bold">Boutique • Raipur</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide uppercase">
+                    <a href="#home" class="hover:text-burgundy-800 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-burgundy-800 hover:after:w-full after:transition-all">Home</a>
+                    <a href="#catalogue" class="hover:text-burgundy-800 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-burgundy-800 hover:after:w-full after:transition-all">Outfits</a>
+                    <a href="#experience" class="hover:text-burgundy-800 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-burgundy-800 hover:after:w-full after:transition-all">Experience</a>
+                    <a href="#about" class="hover:text-burgundy-800 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-burgundy-800 hover:after:w-full after:transition-all">About Owner</a>
+                    <a href="#location" class="hover:text-burgundy-800 transition-colors py-1 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-burgundy-800 hover:after:w-full after:transition-all">Visit Us</a>
+                </div>
+
+                <!-- CTA Actions -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="tel:07722977893" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-burgundy-800 border border-burgundy-800/30 px-4 py-2.5 rounded-full hover:bg-burgundy-800 hover:text-ivory-50 transition-all duration-300">
+                        <i class="fa-solid fa-phone text-gold-500"></i>
+                        <span>077229 77893</span>
+                    </a>
+                    <a href="https://instagram.com/chahatboutique_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider bg-burgundy-800 text-ivory-50 px-5 py-2.5 rounded-full hover:bg-burgundy-900 transition-all duration-300 shadow-md hover:shadow-lg">
+                        <i class="fa-brands fa-instagram text-gold-400"></i>
+                        <span>Explore IG</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" type="button" class="text-charcoal hover:text-burgundy-800 focus:outline-none p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory-100 border-b border-burgundy-800/10 px-6 py-6 space-y-4">
+            <a href="#home" class="mobile-nav-link block text-base font-serif text-charcoal hover:text-burgundy-800">Home</a>
+            <a href="#catalogue" class="mobile-nav-link block text-base font-serif text-charcoal hover:text-burgundy-800">Catalogue Outfits</a>
+            <a href="#experience" class="mobile-nav-link block text-base font-serif text-charcoal hover:text-burgundy-800">Boutique Experience</a>
+            <a href="#about" class="mobile-nav-link block text-base font-serif text-charcoal hover:text-burgundy-800">About Owner</a>
+            <a href="#location" class="mobile-nav-link block text-base font-serif text-charcoal hover:text-burgundy-800">Location & Directions</a>
+            <div class="pt-4 border-t border-burgundy-800/10 flex flex-col gap-3">
+                <a href="tel:07722977893" class="w-full text-center text-xs font-semibold uppercase tracking-wider text-burgundy-800 border border-burgundy-800 px-4 py-3 rounded-full">
+                    Call: 077229 77893
+                </a>
+                <a href="https://instagram.com/chahatboutique_" target="_blank" class="w-full text-center text-xs font-semibold uppercase tracking-wider bg-burgundy-800 text-ivory-50 px-4 py-3 rounded-full">
+                    Instagram (@chahatboutique_)
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITH UNTINTED LIT BOARD BG & RED GLASSMorphism CARD -->
+    <section id="home" class="relative min-h-[92vh] flex items-center justify-center overflow-hidden hero-bg-natural px-4 py-16">
+        <!-- Optional light vignette overlay for edge grounding -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/30 pointer-events-none"></div>
+
+        <!-- RED GLASS CARD (Translucent Burgundy Overlay) -->
+        <div class="relative z-10 max-w-4xl mx-auto w-full burgundy-glass-card rounded-3xl p-8 sm:p-14 text-center text-ivory-50 my-8">
+            
+            <!-- Google Rating Pill Badge -->
+            <div class="inline-flex items-center gap-3 bg-ivory-50/10 backdrop-blur-md border border-gold-400/50 px-5 py-2 rounded-full mb-6 shadow-xl">
+                <div class="flex text-gold-400 text-xs gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <span class="text-xs font-bold tracking-wider uppercase text-ivory-100">4.9 Star Google Rating</span>
+                <span class="text-gold-400 text-xs">|</span>
+                <span class="text-xs text-ivory-200">Raipur's Premier Boutique</span>
+            </div>
+
+            <h1 class="font-editorial text-4xl sm:text-7xl font-light tracking-tight leading-tight mb-6 text-ivory-50 drop-shadow-md">
+                Chahat Boutique
+            </h1>
+
+            <p class="text-lg sm:text-2xl font-editorial italic text-ivory-200 max-w-2xl mx-auto mb-4 font-light">
+                "Where timeless Indian craftsmanship meets Gen-Z modern elegance."
+            </p>
+
+            <p class="text-xs sm:text-sm tracking-[0.3em] uppercase text-gold-400 mb-8 font-semibold">
+                Ethnic • Indo-Ethnic • Daily Wear & Bespoke Couture
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#catalogue" class="w-full sm:w-auto px-9 py-4 bg-gold-500 hover:bg-gold-600 text-burgundy-900 font-bold uppercase tracking-widest text-xs rounded-full shadow-lg hover:shadow-2xl transition-all duration-300">
+                    Explore Outfits <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                </a>
+                <a href="#location" class="w-full sm:w-auto px-9 py-4 border border-ivory-100/40 text-ivory-100 hover:bg-ivory-50/10 font-bold uppercase tracking-widest text-xs rounded-full transition-all duration-300">
+                    Visit Store in Raipur
+                </a>
+            </div>
+
+            <!-- Quick Store Meta Highlights inside Hero Card -->
+            <div class="mt-12 pt-8 border-t border-ivory-100/20 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div class="px-2">
+                    <span class="block text-2xl font-editorial font-bold text-gold-400">185+</span>
+                    <span class="text-[10px] uppercase tracking-widest text-ivory-200">Curated Outfits</span>
+                </div>
+                <div class="px-2">
+                    <span class="block text-2xl font-editorial font-bold text-gold-400">4.9 ★</span>
+                    <span class="text-[10px] uppercase tracking-widest text-ivory-200">Google Rating</span>
+                </div>
+                <div class="px-2">
+                    <span class="block text-2xl font-editorial font-bold text-gold-400">Bespoke</span>
+                    <span class="text-[10px] uppercase tracking-widest text-ivory-200">Tailored Fits</span>
+                </div>
+                <div class="px-2">
+                    <span class="block text-2xl font-editorial font-bold text-gold-400">Raipur</span>
+                    <span class="text-[10px] uppercase tracking-widest text-ivory-200">Tatibandh Colony</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BRAND STORY & FOUNDER SECTION -->
+    <section id="about" class="py-20 bg-ivory-100 border-b border-burgundy-800/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-block border-l-2 border-gold-500 pl-4">
+                        <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy-800">Meet The Visionary</span>
+                    </div>
+                    <h2 class="font-editorial text-4xl sm:text-5xl font-light text-burgundy-900 leading-tight">
+                        Crafted for the modern woman who adores grace.
+                    </h2>
+                    <p class="text-charcoal/80 text-sm sm:text-base leading-relaxed font-light">
+                        Founded by <strong class="text-burgundy-800 font-semibold">Pushti Raheja</strong> (<a href="https://instagram.com/pushti_raheja30" target="_blank" class="underline hover:text-gold-600">@pushti_raheja30</a>), <strong>Chahat Boutique</strong> is Raipur’s premiere destination for effortless ethnic, contemporary Shararas, vibrant Anarkalis, and chic daily wear ensembles.
+                    </p>
+                    <p class="text-charcoal/70 text-sm leading-relaxed">
+                        Every outfit in our boutique is curated with attention to fabric quality, fine embroidery, and modern color palettes designed to accentuate your individuality.
+                    </p>
+
+                    <!-- Founder Signature Badge -->
+                    <div class="pt-4 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center font-editorial text-xl font-bold shadow-md">
+                            PR
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-sm text-burgundy-900">Pushti Raheja</h4>
+                            <p class="text-xs text-charcoal/60">Creative Director & Owner • @pushti_raheja30</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Cards Grid -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="bg-ivory-50 p-8 rounded-2xl border border-burgundy-800/10 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-burgundy-50 text-burgundy-800 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-gem text-lg text-gold-500"></i>
+                        </div>
+                        <h3 class="font-editorial text-2xl text-burgundy-900 font-semibold mb-2">Festive Ethnic</h3>
+                        <p class="text-xs text-charcoal/70 leading-relaxed">Heavy hand-worked Shararas, Gota Patti work, metallic embroidery, and regal celebration outfits.</p>
+                    </div>
+
+                    <div class="bg-ivory-50 p-8 rounded-2xl border border-burgundy-800/10 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-burgundy-50 text-burgundy-800 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-sparkles text-lg text-gold-500"></i>
+                        </div>
+                        <h3 class="font-editorial text-2xl text-burgundy-900 font-semibold mb-2">Indo-Ethnic Fusion</h3>
+                        <p class="text-xs text-charcoal/70 leading-relaxed">Playful pastel shades, fluid silhouettes, and modern cuts tailored for Gen-Z aesthetic preferences.</p>
+                    </div>
+
+                    <div class="bg-ivory-50 p-8 rounded-2xl border border-burgundy-800/10 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-burgundy-50 text-burgundy-800 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-shirt text-lg text-gold-500"></i>
+                        </div>
+                        <h3 class="font-editorial text-2xl text-burgundy-900 font-semibold mb-2">Daily Designer Wear</h3>
+                        <p class="text-xs text-charcoal/70 leading-relaxed">Lightweight cottons, subtle print combinations, and soft silk suits engineered for comfortable everyday glam.</p>
+                    </div>
+
+                    <div class="bg-ivory-50 p-8 rounded-2xl border border-burgundy-800/10 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-10 h-10 rounded-xl bg-burgundy-50 text-burgundy-800 flex items-center justify-center mb-6">
+                            <i class="fa-solid fa-scissors text-lg text-gold-500"></i>
+                        </div>
+                        <h3 class="font-editorial text-2xl text-burgundy-900 font-semibold mb-2">Custom Fitting</h3>
+                        <p class="text-xs text-charcoal/70 leading-relaxed">In-house custom measurements & fitting services to ensure every piece fits your unique frame flawlessly.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OUTFIT CATALOGUE SECTION -->
+    <section id="catalogue" class="py-24 bg-ivory-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-600">The Couture Lookbook</span>
+                <h2 class="font-editorial text-4xl sm:text-6xl text-burgundy-900 font-light mt-2 mb-4">
+                    Featured Outfit Catalogue
+                </h2>
+                <div class="w-16 h-[2px] bg-gold-500 mx-auto mb-6"></div>
+                <p class="text-sm text-charcoal/70 font-light max-w-xl mx-auto">
+                    Explore our signature suits, Shararas, and designer sets. Click any outfit card to view details or send an instant WhatsApp query.
+                </p>
+
+                <!-- Dynamic Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-2 mt-8">
+                    <button class="filter-btn active px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-burgundy-800 text-ivory-50 transition-all shadow-md" data-filter="all">All Outfits</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-ivory-200 text-charcoal hover:bg-burgundy-800 hover:text-ivory-50 transition-all" data-filter="festive">Festive Ethnic</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-ivory-200 text-charcoal hover:bg-burgundy-800 hover:text-ivory-50 transition-all" data-filter="royal">Royal Ethnic</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-ivory-200 text-charcoal hover:bg-burgundy-800 hover:text-ivory-50 transition-all" data-filter="indo-ethnic">Indo-Ethnic</button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-ivory-200 text-charcoal hover:bg-burgundy-800 hover:text-ivory-50 transition-all" data-filter="statement">Statement Wear</button>
+                </div>
+            </div>
+
+            <!-- Outfits Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10">
+
+                <!-- OUTFIT 1: Green Sharara (outfit1.jpg / unnamed-10.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="indo-ethnic">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit1.jpg" alt="Olive Green Sharara Set" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-10.jpg';">
+                        <span class="absolute top-4 left-4 bg-burgundy-800 text-ivory-50 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">New Arrival</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Indo-Ethnic Fusion</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Olive Green & Cyan Sharara</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Gradient turquoise cyan & mint green bandhani print Sharara suit featuring silver neckline embroidery and matching dupatta.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock • Custom Fit</span>
+                            <button onclick="openModal('Olive Green & Cyan Sharara', 'Gradient turquoise cyan & mint green bandhani print Sharara suit featuring silver neckline embroidery and matching dupatta.', 'Indo-Ethnic Fusion', 'outfit1.jpg', 'unnamed-10.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OUTFIT 2: Maroon Anarkali (outfit2.jpg / unnamed-9.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="royal">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit2.jpg" alt="Maroon Mirror-Work Anarkali" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-9.jpg';">
+                        <span class="absolute top-4 left-4 bg-gold-500 text-burgundy-900 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Royal Edit</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Royal Ethnic</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Maroon Mirror-Work Anarkali</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Opulent rich maroon silk Anarkali dress embellished with heavy Gota Patti motifs and a opulent embroidered dupatta.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock • Handcrafted</span>
+                            <button onclick="openModal('Maroon Mirror-Work Anarkali', 'Opulent rich maroon silk Anarkali dress embellished with heavy Gota Patti motifs and a opulent embroidered dupatta.', 'Royal Ethnic', 'outfit2.jpg', 'unnamed-9.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OUTFIT 3: Sage Green Palazzo (outfit3.jpg / unnamed-8.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="festive">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit3.jpg" alt="Pastel Sage Kurta Set" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-8.jpg';">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Festive Ethnic</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Pastel Sage Kurta Set</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Earthy pastel sage green silk Kurti paired with detailed silver threadwork palazzo and scalloped border dupatta.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock • Custom Fit</span>
+                            <button onclick="openModal('Pastel Sage Kurta Set', 'Earthy pastel sage green silk Kurti paired with detailed silver threadwork palazzo and scalloped border dupatta.', 'Festive Ethnic', 'outfit3.jpg', 'unnamed-8.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OUTFIT 4: Royal Blue Suit (outfit4.jpg / unnamed-6.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="statement">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit4.jpg" alt="Royal Blue Embroidered Set" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-6.jpg';">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Statement Wear</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Royal Blue Contrast Set</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Striking deep sapphire royal blue silk Kurti set paired with contrasting sky-blue embroidered drape.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock</span>
+                            <button onclick="openModal('Royal Blue Contrast Set', 'Striking deep sapphire royal blue silk Kurti set paired with contrasting sky-blue embroidered drape.', 'Statement Wear', 'outfit4.jpg', 'unnamed-6.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OUTFIT 5: Blush Pink Lehenga Set (outfit5.jpg / unnamed-4.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="indo-ethnic">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit5.jpg" alt="Blush Pink Designer Set" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-4.jpg';">
+                        <span class="absolute top-4 left-4 bg-burgundy-800 text-ivory-50 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Gen-Z Favorite</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Indo-Ethnic Fusion</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Blush Pink Designer Set</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Fluid dusty rose blush pink flared ensemble crafted with silver lace detailing for engagement & bridesmaid glam.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock • Custom Order</span>
+                            <button onclick="openModal('Blush Pink Designer Set', 'Fluid dusty rose blush pink flared ensemble crafted with silver lace detailing for engagement & bridesmaid glam.', 'Indo-Ethnic Fusion', 'outfit5.jpg', 'unnamed-4.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- OUTFIT 6: Crimson Red Kurta Suit (outfit6.jpg / unnamed-3.jpg) -->
+                <div class="outfit-card group bg-ivory-100 rounded-2xl overflow-hidden border border-burgundy-800/10 shadow-sm hover:shadow-xl transition-all duration-500" data-category="festive">
+                    <div class="relative aspect-[3/4] img-zoom-container bg-stone-200">
+                        <img src="outfit6.jpg" alt="Crimson Red Kurta Suit" class="w-full h-full object-cover img-zoom" onerror="this.onerror=null; this.src='unnamed-3.jpg';">
+                        <span class="absolute top-4 left-4 bg-gold-500 text-burgundy-900 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full shadow-md">Bestseller</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block mb-1">Festive Ethnic</span>
+                        <h3 class="font-editorial text-2xl font-semibold text-burgundy-900 mb-2">Crimson Red Kurta Suit</h3>
+                        <p class="text-xs text-charcoal/70 line-clamp-2 mb-4 font-light">Vibrant crimson red suit embellished with traditional golden embroidery borders, pearl fringe accents, and net dupatta.</p>
+                        <div class="flex items-center justify-between pt-3 border-t border-burgundy-800/10">
+                            <span class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">In Stock • Tailored Fit</span>
+                            <button onclick="openModal('Crimson Red Kurta Suit', 'Vibrant crimson red suit embellished with traditional golden embroidery borders, pearl fringe accents, and net dupatta.', 'Festive Ethnic', 'outfit6.jpg', 'unnamed-3.jpg')" class="text-xs font-bold uppercase tracking-wider text-gold-600 hover:text-burgundy-800 flex items-center gap-1">
+                                View Details <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Instagram Callout Banner -->
+            <div class="mt-16 bg-burgundy-900 rounded-3xl p-8 sm:p-12 text-center text-ivory-50 relative overflow-hidden shadow-2xl">
+                <div class="relative z-10 max-w-2xl mx-auto space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-400">@chahatboutique_ on Instagram</span>
+                    <h3 class="font-editorial text-3xl sm:text-5xl font-light">Custom Colors & Alterations Needed?</h3>
+                    <p class="text-xs sm:text-sm text-ivory-200 font-light">
+                        We post daily arrivals, trial reels, and client pictures on our Instagram feed. Send us a message or visit our store in Tatibandh Colony!
+                    </p>
+                    <div class="pt-4 flex flex-wrap justify-center gap-4">
+                        <a href="https://instagram.com/chahatboutique_" target="_blank" class="px-8 py-3.5 bg-gold-500 hover:bg-gold-600 text-burgundy-900 text-xs font-bold uppercase tracking-wider rounded-full transition-all">
+                            Visit Instagram Page
+                        </a>
+                        <a href="https://wa.me/9107722977893?text=Hi%20Chahat%20Boutique,%20I%20would%20like%20to%20inquire%20about%20outfit%20customizations" target="_blank" class="px-8 py-3.5 border border-ivory-100/40 text-ivory-50 hover:bg-ivory-50/10 text-xs font-bold uppercase tracking-wider rounded-full transition-all">
+                            WhatsApp Direct
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOUTIQUE INTERIOR & EXPERIENCE SECTION -->
+    <section id="experience" class="py-24 bg-ivory-100 border-t border-b border-burgundy-800/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Store Image Showcase -->
+                <div class="lg:col-span-7">
+                    <div class="relative rounded-3xl overflow-hidden border border-burgundy-800/10 shadow-2xl group">
+                        <img src="store-interior.jpg" alt="Chahat Boutique Store Interior" class="w-full h-full object-cover min-h-[380px] sm:min-h-[460px] group-hover:scale-105 transition-transform duration-700" onerror="this.onerror=null; this.src='unnamed-2.jpg';">
+                        <div class="absolute inset-0 bg-gradient-to-t from-burgundy-900/80 via-transparent to-transparent flex items-end p-8 text-ivory-50">
+                            <div>
+                                <span class="text-[10px] uppercase tracking-widest text-gold-400 font-bold block">Raipur Showroom</span>
+                                <h4 class="font-editorial text-2xl font-light">Spacious Trial Lounges & Color Racks</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Details Column -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-600">The Shopping Experience</span>
+                    <h2 class="font-editorial text-4xl sm:text-5xl font-light text-burgundy-900 leading-tight">
+                        Step into a world of vibrant fabrics & warm hospitality.
+                    </h2>
+                    <p class="text-charcoal/80 text-sm leading-relaxed font-light">
+                        Located conveniently in Tatibandh Colony near Narula Garden, our air-conditioned boutique offers an expansive collection space where you can browse hundreds of color-coordinated racks at your leisure.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-burgundy-900">Dedicated Fitting Lounge</h4>
+                                <p class="text-xs text-charcoal/70">Comfortable seating and trial space for relaxed family shopping.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-burgundy-900">Personal Styling Guidance</h4>
+                                <p class="text-xs text-charcoal/70">Expert styling support to match dupattas, embroideries, and fits.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-8 h-8 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0 mt-1">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sm text-burgundy-900">4.9 ★ Customer Rating</h4>
+                                <p class="text-xs text-charcoal/70">Highest rated women's boutique in Tatibandh, Raipur.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="tel:07722977893" class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-wider bg-burgundy-800 text-ivory-50 px-8 py-4 rounded-full hover:bg-burgundy-900 transition-all shadow-md">
+                            <i class="fa-solid fa-phone text-gold-400"></i>
+                            <span>Call 077229 77893 for Appointments</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION & MAP SECTION -->
+    <section id="location" class="py-24 bg-ivory-50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Contact Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold-600 block mb-2">Visit Our Studio</span>
+                        <h2 class="font-editorial text-4xl sm:text-5xl font-light text-burgundy-900">
+                            Location & Store Contact
+                        </h2>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-burgundy-900 mb-1">Store Address</h4>
+                                <p class="text-sm text-charcoal/80 leading-relaxed">
+                                    Chahat Boutique, MIG-182, near Narula Garden, Tatibandh Colony, Raipur, Chhattisgarh 492099
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-burgundy-900 mb-1">Phone & WhatsApp</h4>
+                                <a href="tel:07722977893" class="text-sm font-semibold text-burgundy-800 hover:underline">
+                                    077229 77893
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Instagram -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-burgundy-800 text-gold-400 flex items-center justify-center shrink-0">
+                                <i class="fa-brands fa-instagram text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-burgundy-900 mb-1">Social Handles</h4>
+                                <p class="text-sm text-charcoal/80">
+                                    Boutique: <a href="https://instagram.com/chahatboutique_" target="_blank" class="text-burgundy-800 font-semibold hover:underline">@chahatboutique_</a><br>
+                                    Owner: <a href="https://instagram.com/pushti_raheja30" target="_blank" class="text-burgundy-800 font-semibold hover:underline">@pushti_raheja30</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Directions Button -->
+                    <div class="pt-2">
+                        <a href="https://maps.google.com/?q=Chahat+Boutique+MIG-182+near+Narula+Garden+Tatibandh+Colony+Raipur+Chhattisgarh+492099" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-burgundy-800 hover:bg-burgundy-900 text-ivory-50 px-8 py-4 rounded-full text-xs font-bold uppercase tracking-widest transition-all shadow-lg">
+                            <i class="fa-solid fa-diamond-turn-right text-gold-400"></i>
+                            <span>Get Google Maps Directions</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Map Screenshot Image -->
+                <div class="lg:col-span-7">
+                    <div class="relative rounded-3xl overflow-hidden border border-burgundy-800/20 shadow-2xl bg-ivory-200">
+                        <img src="map.jpg" alt="Chahat Boutique Google Map" class="w-full h-full object-cover min-h-[380px] sm:min-h-[440px]" onerror="this.onerror=null; this.src='Screenshot 2026-11-09 at 2.49.05 PM.jpg';">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-burgundy-900 text-ivory-100 pt-20 pb-12 border-t-2 border-gold-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-16 border-b border-ivory-100/10">
+                
+                <!-- Brand Info -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="logo-circle-frame">
+                            <img src="logo.png" alt="Chahat Boutique Logo" class="w-full h-full object-cover" onerror="this.onerror=null; this.src='unnamed.png';">
+                        </div>
+                        <div>
+                            <span class="font-editorial text-3xl font-bold tracking-wider text-ivory-50 block leading-none">CHAHAT</span>
+                            <span class="text-[9px] uppercase tracking-[0.25em] text-gold-400 font-bold">Boutique • Raipur</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-ivory-200/80 leading-relaxed font-light max-w-sm">
+                        Raipur's premier fashion studio specializing in ethnic wear, Sharara sets, Anarkalis, and designer daily wear. Managed by Pushti Raheja.
+                    </p>
+                    <div class="flex items-center gap-4 text-gold-400">
+                        <a href="https://instagram.com/chahatboutique_" target="_blank" class="w-9 h-9 rounded-full bg-ivory-50/10 flex items-center justify-center hover:bg-gold-500 hover:text-burgundy-900 transition-colors">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="tel:07722977893" class="w-9 h-9 rounded-full bg-ivory-50/10 flex items-center justify-center hover:bg-gold-500 hover:text-burgundy-900 transition-colors">
+                            <i class="fa-solid fa-phone text-sm"></i>
+                        </a>
+                        <a href="https://wa.me/9107722977893" target="_blank" class="w-9 h-9 rounded-full bg-ivory-50/10 flex items-center justify-center hover:bg-gold-500 hover:text-burgundy-900 transition-colors">
+                            <i class="fa-brands fa-whatsapp text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Navigation</h4>
+                    <ul class="space-y-2.5 text-xs font-light text-ivory-200">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors">Home Page</a></li>
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Outfit Lookbook</a></li>
+                        <li><a href="#experience" class="hover:text-gold-400 transition-colors">Boutique Experience</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">About Pushti Raheja</a></li>
+                        <li><a href="#location" class="hover:text-gold-400 transition-colors">Location & Map</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Categories</h4>
+                    <ul class="space-y-2.5 text-xs font-light text-ivory-200">
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Festive Ethnic Suits</a></li>
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Sharara & Garara Sets</a></li>
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Mirror Work Anarkalis</a></li>
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Indo-Western Fusion</a></li>
+                        <li><a href="#catalogue" class="hover:text-gold-400 transition-colors">Daily Cotton Wear</a></li>
+                    </ul>
+                </div>
+
+                <!-- Store Info Summary -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Store Hours</h4>
+                    <div class="text-xs font-light text-ivory-200 space-y-2">
+                        <p class="font-medium text-ivory-50">Open All 7 Days</p>
+                        <p>11:00 AM - 9:00 PM</p>
+                        <p class="text-gold-400 font-semibold pt-1">Phone: 077229 77893</p>
+                        <p class="text-[11px] text-ivory-300">4.9 ★ Google Rating</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-[11px] text-ivory-300 font-light gap-4">
+                <p>© 2026 Chahat Boutique Raipur. All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="https://instagram.com/pushti_raheja30" target="_blank" class="hover:underline">Owner: @pushti_raheja30</a>
+                    <span>•</span>
+                    <a href="https://instagram.com/chahatboutique_" target="_blank" class="hover:underline">IG: @chahatboutique_</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE QUICK VIEW MODAL -->
+    <div id="outfit-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-md transition-opacity duration-300">
+        <div class="bg-ivory-50 rounded-3xl max-w-4xl w-full overflow-hidden border border-burgundy-800/20 shadow-2xl relative flex flex-col md:flex-row max-h-[90vh]">
+            
+            <!-- Close Button -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-burgundy-900 text-ivory-50 flex items-center justify-center hover:bg-burgundy-800 transition-colors shadow-lg">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- Image Side -->
+            <div class="md:w-1/2 bg-stone-200 relative min-h-[300px] md:min-h-[500px]">
+                <img id="modal-img" src="" alt="Outfit preview" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Details Side -->
+            <div class="md:w-1/2 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto">
+                <div class="space-y-4">
+                    <span id="modal-tag" class="text-[10px] uppercase tracking-widest text-gold-600 font-bold block">Collection Item</span>
+                    <h3 id="modal-title" class="font-editorial text-3xl font-semibold text-burgundy-900">Outfit Title</h3>
+                    <div class="w-12 h-[2px] bg-gold-500"></div>
+                    <p id="modal-desc" class="text-xs sm:text-sm text-charcoal/80 leading-relaxed font-light">
+                        Outfit description details.
+                    </p>
+
+                    <div class="bg-ivory-100 p-4 rounded-xl border border-burgundy-800/10 space-y-2 text-xs">
+                        <div class="flex justify-between text-charcoal/70">
+                            <span>Availability:</span>
+                            <span class="font-semibold text-burgundy-900">In Store (Raipur)</span>
+                        </div>
+                        <div class="flex justify-between text-charcoal/70">
+                            <span>Customization:</span>
+                            <span class="font-semibold text-burgundy-900">Fitting & Stitching Available</span>
+                        </div>
+                        <div class="flex justify-between text-charcoal/70">
+                            <span>Google Rating:</span>
+                            <span class="font-semibold text-gold-600">4.9 ★ Verified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-6 space-y-3">
+                    <a id="modal-wa-btn" href="#" target="_blank" class="w-full flex items-center justify-center gap-2 bg-burgundy-800 hover:bg-burgundy-900 text-ivory-50 py-3.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all shadow-md">
+                        <i class="fa-brands fa-whatsapp text-sm text-gold-400"></i>
+                        <span>Inquire Price on WhatsApp</span>
+                    </a>
+                    <a href="tel:07722977893" class="w-full flex items-center justify-center gap-2 border border-burgundy-800 text-burgundy-800 hover:bg-burgundy-800 hover:text-ivory-50 py-3 rounded-full text-xs font-bold uppercase tracking-wider transition-all">
+                        <i class="fa-solid fa-phone text-xs"></i>
+                        <span>Call Store: 077229 77893</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col gap-3">
+        <!-- WhatsApp Chat -->
+        <a href="https://wa.me/9107722977893?text=Hi%20Chahat%20Boutique,%20I%20am%20interested%20in%20your%20ethnic%20collection!" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="w-12 h-12 sm:w-14 sm:h-14 bg-emerald-600 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <!-- Call Button -->
+        <a href="tel:07722977893" aria-label="Call Chahat Boutique" class="w-12 h-12 sm:w-14 sm:h-14 bg-burgundy-800 text-gold-400 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300 border border-gold-400/30">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Filter Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const outfitCards = document.querySelectorAll('.outfit-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-burgundy-800', 'text-ivory-50', 'shadow-md');
+                    b.classList.add('bg-ivory-200', 'text-charcoal');
+                });
+                btn.classList.remove('bg-ivory-200');
+                btn.classList.add('bg-burgundy-800', 'text-ivory-50', 'shadow-md');
+
+                const filter = btn.getAttribute('data-filter');
+
+                outfitCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('outfit-modal');
+        const modalImg = document.getElementById('modal-img');
+        const modalTitle = document.getElementById('modal-title');
+        const modalDesc = document.getElementById('modal-desc');
+        const modalTag = document.getElementById('modal-tag');
+        const modalWaBtn = document.getElementById('modal-wa-btn');
+
+        function openModal(title, description, tag, imgSrc, fallbackSrc) {
+            modalTitle.textContent = title;
+            modalDesc.textContent = description;
+            modalTag.textContent = tag;
+            
+            modalImg.src = imgSrc;
+            modalImg.onerror = function() {
+                this.src = fallbackSrc;
+            };
+
+            const encodedText = encodeURIComponent(`Hi Chahat Boutique, I am inquiring about the "${title}" featured on your website.`);
+            modalWaBtn.href = `https://wa.me/9107722977893?text=${encodedText}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
